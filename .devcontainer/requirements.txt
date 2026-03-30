@@ -13,7 +13,7 @@ pickleshare==0.7.5
 prompt-toolkit==3.0.39
 ptyprocess==0.7.0
 pure-eval==0.2.2
-Pygments==2.16.1
+Pygments==2.20.0
 rich==13.5.2
 six==1.16.0
 stack-data==0.6.2
